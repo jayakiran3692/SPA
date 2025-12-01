@@ -1,0 +1,18 @@
+{
+  "applications": [
+    {
+      "name": "SPA",
+      "memory": "128M",
+      "instances": 1,
+      "buildpacks": [
+        "nodejs_buildpack"
+      ],
+      "command": "node index.js",
+      "path": ".",
+      "env": {
+        "NODE_ENV": "production"
+      },
+      "random-route": true
+    }
+  ]
+}
